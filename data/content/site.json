@@ -1,0 +1,104 @@
+{
+  "name": "Contrv Ruido",
+  "hero": {
+    "kicker": "01 / Inicio",
+    "title": "La escena no se detiene.",
+    "dek": "Medio local de la música independiente. Cada banda enlaza su biografía, su estilo, sus integrantes, sus fotos y sus videos.",
+    "href": "/en-escena",
+    "linkLabel": "Entrar a En escena",
+    "image": "asincrono-01.webp",
+    "imageAlt": "Fotografía de prensa de Asíncrono"
+  },
+  "latestTitle": "Último ruido.",
+  "latest": [
+    { "kicker": "Reseña de disco", "post": "fractum-terra" },
+    { "kicker": "Registro", "gallery": "sheut-prensa" },
+    { "kicker": "Ficha", "post": "wounds-of-christ-ficha" },
+    { "kicker": "Ficha", "post": "201-groove" }
+  ],
+  "liveGallery": "sheut-prensa",
+  "liveKicker": "Registro fotográfico",
+  "liveTitle": "En escena.",
+  "liveDek": "Las fotos del archivo cuelgan de la ficha de su banda.",
+  "bandsTitle": "Bandas, en el orden del resumen.",
+  "directory": [
+    {
+      "title": "Contraruido",
+      "dek": "Presentación del medio, trayectoria y biografía.",
+      "href": "/contraruido"
+    },
+    {
+      "title": "En escena",
+      "dek": "Cobertura de eventos, reseña y registro fotográfico.",
+      "href": "/en-escena"
+    },
+    {
+      "title": "Entre líneas",
+      "dek": "Reseñas de discos y columnas.",
+      "href": "/entre-lineas"
+    },
+    {
+      "title": "Agenda",
+      "dek": "Fechas de tocatas, conciertos y eventos.",
+      "href": "/agenda"
+    }
+  ],
+  "medium": {
+    "title": "Contraruido",
+    "dek": "El medio, aparte de las bandas que cubre.",
+    "parts": [
+      {
+        "id": "presentacion",
+        "title": "Presentación",
+        "body": [
+          "Contrv Ruido es el medio de esta escena. Publica fichas de bandas, reseñas de discos, el registro fotográfico y la agenda de tocatas, conciertos y eventos.",
+          "Esta edición corre en este equipo y sale del archivo Promoción Pumapu 2027: dossiers, bios, reseñas y fotografías de prensa."
+        ]
+      },
+      {
+        "id": "trayectoria",
+        "title": "Trayectoria",
+        "body": [
+          "El material fechado en el archivo corresponde a 2026, con discos y adelantos que la propia prensa sitúa hacia 2027.",
+          "No hay números anteriores cargados en la carpeta. La trayectoria publicada es la de este archivo, no una cronología inventada del medio."
+        ]
+      },
+      {
+        "id": "biografia",
+        "title": "Biografía",
+        "body": [
+          "El medio trabaja las bandas que ya entregaron prensa: Concepción, Hualpén, Santiago y la Región del Biobío aparecen porque así figuran en las fichas.",
+          "Cada banda tiene su propia página. Ahí se leen la biografía, el estilo y los integrantes, y desde ahí se abren sus fotos y sus videos."
+        ]
+      }
+    ]
+  },
+  "agenda": {
+    "title": "Agenda",
+    "dek": "Tocatas, conciertos y eventos. El archivo todavía no trae fechas.",
+    "empty": "Cuando entren flyers o confirmaciones, se anotan en uno de estos tres registros.",
+    "groups": [
+      {
+        "id": "tocatas",
+        "title": "Fechas de tocatas",
+        "dek": "Sin tocatas cargadas."
+      },
+      {
+        "id": "conciertos",
+        "title": "Conciertos",
+        "dek": "Sin conciertos cargados."
+      },
+      {
+        "id": "eventos",
+        "title": "Eventos",
+        "dek": "Sin eventos cargados."
+      }
+    ]
+  },
+  "cta": {
+    "title": "¿Tienes algo que hacer sonar?",
+    "dek": "Si tienes una banda o proyecto musical independiente, el mensaje queda guardado en este equipo.",
+    "href": "/contacto",
+    "label": "Envíanos tu proyecto"
+  }
+}

@@ -1,0 +1,8 @@
+[tool.vercel]
+entrypoint = "server.app:app"
+
+[tool.vercel.scripts]
+build = "npm --prefix apps/web ci && npm --prefix apps/web run build && rm -rf apps/web/node_modules"
+
+[tool.vercel.fastapi.static]
+cdn = true

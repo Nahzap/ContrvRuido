@@ -1,0 +1,75 @@
+[
+  {
+    "slug": "sheut-prensa",
+    "title": "Sheut, archivo fotográfico",
+    "summary": "Cuatro fotografías de prensa de Sheut. El archivo no indica fotógrafo ni fecha de la sesión.",
+    "placement": "registro",
+    "bandSlug": "sheut",
+    "userNeed": "inspire",
+    "source": "Promocion Pumapu 2027 / bandas/sheut",
+    "images": [
+      {
+        "file": "sheut-02.webp",
+        "alt": "Sheut de cuerpo entero, fotografía de prensa",
+        "credit": "Archivo Promoción Pumapu 2027"
+      },
+      {
+        "file": "sheut-03.webp",
+        "alt": "Retrato de grupo de Sheut",
+        "credit": "Archivo Promoción Pumapu 2027"
+      },
+      {
+        "file": "sheut-04.webp",
+        "alt": "Sheut frente a un arbusto en flor",
+        "credit": "Archivo Promoción Pumapu 2027"
+      },
+      {
+        "file": "sheut-01.webp",
+        "alt": "Sheut desde arriba, con desenfoque de movimiento",
+        "credit": "Archivo Promoción Pumapu 2027"
+      }
+    ]
+  },
+  {
+    "slug": "asincrono-prensa",
+    "title": "Asíncrono, sesión de prensa",
+    "summary": "Selección de la sesión de prensa de Asíncrono. El zip original sigue en el archivo y no se publica completo.",
+    "placement": "registro",
+    "bandSlug": "asincrono",
+    "userNeed": "inspire",
+    "source": "Promocion Pumapu 2027 / bandas/Asincrono",
+    "images": [
+      {
+        "file": "asincrono-01.webp",
+        "alt": "Fotografía de prensa de Asíncrono",
+        "credit": "Archivo Promoción Pumapu 2027"
+      },
+      {
+        "file": "asincrono-02.webp",
+        "alt": "Fotografía de prensa de Asíncrono, formato vertical",
+        "credit": "Archivo Promoción Pumapu 2027"
+      },
+      {
+        "file": "asincrono-03.webp",
+        "alt": "Fotografía de prensa de Asíncrono, tercera toma",
+        "credit": "Archivo Promoción Pumapu 2027"
+      }
+    ]
+  },
+  {
+    "slug": "wounds-prensa",
+    "title": "Wounds of Christ",
+    "summary": "Fotografía de la banda y logotipo entregados en el dossier.",
+    "placement": "registro",
+    "bandSlug": "wounds-of-christ",
+    "userNeed": "inspire",
+    "source": "Promocion Pumapu 2027 / bandas/Wound of christ",
+    "images": [
+      {
+        "file": "wounds-banda.webp",
+        "alt": "Fotografía de Wounds of Christ",
+        "credit": "Archivo Promoción Pumapu 2027"
+      }
+    ]
+  }
+]

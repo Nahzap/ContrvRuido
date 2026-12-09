@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+apps/web/dist/
+data/*.sqlite
+data/*.sqlite-journal
+data/.write_probe
+Promocion Pumapu 2027/
+.vercel/
