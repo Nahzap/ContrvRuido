@@ -14,6 +14,6 @@ La carpeta `Promocion Pumapu 2027` guarda los originales y no se sube al reposit
 
 ## Vercel
 
-El repositorio se importa tal cual. Cada push a `main` puede volver a publicar el sitio.
+El repositorio se importa tal cual. Vercel usa Python 3.12. Cada push a `main` puede volver a publicar el sitio.
 
 En Vercel el disco no conserva cambios: los mensajes del formulario y las métricas de visita viven solo en la instancia que los recibió. El contenido del prototipo sí queda publicado.
