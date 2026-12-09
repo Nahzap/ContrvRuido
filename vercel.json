@@ -1,9 +1,3 @@
 {
-  "$schema": "https://openapi.vercel.sh/vercel.json",
-  "functions": {
-    "server/app.py": {
-      "includeFiles": "{apps/web/dist/**,data/media/**,data/content/**}",
-      "excludeFiles": "{apps/web/node_modules/**,.venv/**,Promocion Pumapu 2027/**}"
-    }
-  }
+  "$schema": "https://openapi.vercel.sh/vercel.json"
 }
